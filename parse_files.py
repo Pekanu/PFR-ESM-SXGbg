@@ -6,7 +6,7 @@ def get_class_label(dataset, fold):
     if(dataset == "dd" or dataset == "edd"):
         if(fold >= 1 and fold <= 6):
             class_label=1
-        elif(fold >=7 and fold <= 15):
+        elif(fold >= 7 and fold <= 15):
             class_label=2
         elif(fold >=16 and fold <= 24):
             class_label=3
@@ -23,7 +23,7 @@ def get_class_label(dataset, fold):
         else:
             class_label=4
 
-    elif(dataset == "25_SCOPe_DDEDDTG"):
+    elif(dataset == "scope"):
         if(fold >= 1 and fold <= 8):
             class_label=1
         elif(fold >=9 and fold <= 21):
